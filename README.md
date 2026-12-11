@@ -15,6 +15,7 @@ A curated list of amazingly awesome job resources and shiny things.
 
 ## INTL job board 
 *國外工作列表*
+* [CareerBoom](https://careerboom.ai) - AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 * [Career Vault](https://careervault.io/)
 * [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)
 * [Niche Job Boards](https://github.com/tramcar/awesome-job-boards)
